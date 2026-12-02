@@ -52,6 +52,6 @@ graph LR
 ### 📫 Connect & Field Notes
 
 * **Portfolio / Case Studies:** [your-website.com](https://your-website.com)
-* **LinkedIn:** [://linkedin.com](https://://linkedin.com)
+* **LinkedIn:** [://linkedin.com](www.linkedin.com/in/zbigniew-banaszkiewicz-74b87b3a7)
 * **Technical Writing / Architecture Notes:** [Substack / Medium / Blog](https://your-blog.com)
-* **Email:** [you@domain.com](mailto:you@domain.com)
+* **Email:** [you@domain.com](zbigniewbanaszkiewicz@outlook.com)
