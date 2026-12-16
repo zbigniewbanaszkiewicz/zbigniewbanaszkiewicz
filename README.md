@@ -1,4 +1,4 @@
-# 👋 Hi, I'm Zbigniew Banaszkiewicz  — Forward Deployed Engineer (FDE)
+# 👋 Hi, I'm Zbigniew — Forward Deployed Engineer (FDE)
 
 > **Bridging the gap between frontier AI/software capabilities and messy, real-world enterprise production.**
 
